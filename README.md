@@ -8,7 +8,9 @@ I like taking a model from a dataset to something that runs on real hardware: tr
 make it fast enough for a small device. Most of my work is computer vision and deep learning, and lately robot
 learning in simulation and small language models.
 
-**Tools:** Python · PyTorch · OpenCV · C++ · ONNX Runtime · FastAPI · Docker · LangGraph · Raspberry Pi 5 · Git · Linux
+**Languages** Python, C++  
+**ML** PyTorch, OpenCV, ONNX Runtime, LangGraph  
+**Systems** FastAPI, Docker, Raspberry Pi 5, Git, Linux
 
 ### Projects
 
